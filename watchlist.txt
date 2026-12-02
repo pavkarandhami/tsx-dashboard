@@ -1,0 +1,15 @@
+# Your TSX watchlist — one ticker per line.
+# TSX tickers end in ".TO" on Yahoo Finance.
+# Class shares use a dash, e.g. Canadian Tire Class A = CTC-A.TO
+# Lines starting with # are ignored.
+
+RY.TO
+TD.TO
+BNS.TO
+BMO.TO
+CM.TO
+CTC-A.TO
+SHOP.TO
+ENB.TO
+CNR.TO
+ATD.TO

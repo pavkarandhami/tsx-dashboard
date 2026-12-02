@@ -1,0 +1,10 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Generated every run (README images live in docs/images instead)
+output/
+
+# macOS
+.DS_Store
